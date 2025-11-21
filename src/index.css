@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --color-slate-950: #020617;
+  --color-slate-50: #f8fafc;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-slate-950);
+  color: var(--color-slate-50);
+  overflow-x: hidden;
+}
+
+/* Nebula Gradient Animation */
+.bg-nebula {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  background: 
+    radial-gradient(circle at 15% 50%, rgba(76, 29, 149, 0.15), transparent 25%), 
+    radial-gradient(circle at 85% 30%, rgba(56, 189, 248, 0.1), transparent 25%);
+  background-color: #0f172a; /* slate-900 base */
+}
+
+/* Glass Panel Utility */
+.glass-panel {
+  background-color: rgba(30, 41, 59, 0.4); /* slate-800/40 */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Glass Input Utility */
+.glass-input {
+  background-color: rgba(15, 23, 42, 0.6); /* slate-900/60 */
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: white;
+  transition: all 200ms;
+}
+
+.glass-input:focus {
+  border-color: rgba(129, 140, 248, 0.5); /* indigo-400/50 */
+  background-color: rgba(15, 23, 42, 0.8);
+  outline: none;
+}
+
+.glass-input::placeholder {
+  color: #64748b; /* slate-500 */
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
